@@ -1,0 +1,18 @@
+# 46240362761 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-cli/src/lib.rs:320:33: replace < with <= in connect_bound in 60s build + 13s test
+MISSED   crates/rbitcoin-cli/src/lib.rs:1084:27: replace < with <= in format_getinfo in 1s build + 13s test
+MISSED   crates/rbitcoin-consensus/src/block/mod.rs:1455:22: replace > with >= in reject_one_create in 10s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/params.rs:297:40: replace > with >= in ChainParams::bip54_period_last in 10s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/script_pool.rs:98:5: replace pair_cap -> usize with 1 in 16s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::new() in 82s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::from_iter([Default::default()]) in 9s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::new(Default::default()) in 8s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:37:5: replace lock -> loom::sync::MutexGuard<'_, T> with MutexGuard::from(Default::default()) in 9s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::new() in 10s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::from_iter([Default::default()]) in 10s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::new(Default::default()) in 10s build + 68s test
+MISSED   crates/rbitcoin-consensus/src/sync.rs:44:5: replace lock -> shuttle::sync::MutexGuard<'_, T> with MutexGuard::from(Default::default()) in 10s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:114:9: delete match arm 65_536..= 4_294_967_295 in varint_len in 83s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1000:45: replace - with / in eval_script in 85s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1595:11: replace += with *= in instruction_end in 82s build + 69s test
+MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1680:19: replace match guard ctx.const_scriptcode with true in ecdsa_sig_matches in 8s build + 68s test

@@ -1,0 +1,14 @@
+{
+  "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
+  "new_skip": 0,
+  "old_index": 2570,
+  "old_name": "crates/rbitcoin-consensus/src/script/interpreter.rs:1887:35: replace == with != in check_minimal_push",
+  "new_cap_used": false,
+  "run_id": "46240362761",
+  "new_len": 0,
+  "old_len": 40698,
+  "new_remaining": 0,
+  "old_remaining": 38128,
+  "completed_new": 0,
+  "completed_old": 2570
+}
