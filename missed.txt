@@ -16,3 +16,61 @@ MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:114:9: delete match
 MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1000:45: replace - with / in eval_script in 85s build + 69s test
 MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1595:11: replace += with *= in instruction_end in 82s build + 69s test
 MISSED   crates/rbitcoin-consensus/src/script/interpreter.rs:1680:19: replace match guard ctx.const_scriptcode with true in ecdsa_sig_matches in 8s build + 68s test
+# 46240362761 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-electrum/src/json_cpu.rs:57:22: replace > with == in walk in 103s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1161:76: replace + with - in json_len in 102s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1161:76: replace + with * in json_len in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1161:66: replace + with - in json_len in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1161:66: replace + with * in json_len in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1166:17: replace + with - in json_len in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1166:17: replace + with * in json_len in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1164:43: replace + with * in json_len in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1164:39: replace + with * in json_len in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1183:16: replace > with >= in hold_reply in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1662:57: replace + with - in serve_sp_subscribe in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1724:33: replace == with != in serve_sp_subscribe in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1760:31: replace < with <= in start_waiting_sp_scans in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1942:91: replace < with == in on_tip_notes in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:1942:91: replace < with > in on_tip_notes in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2014:16: replace <= with > in lagged_tip in 106s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2020:36: replace && with || in lagged_tip in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2020:68: replace > with >= in lagged_tip in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2246:44: replace && with || in block_outpoint_touch in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2246:19: replace == with != in block_outpoint_touch in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2246:34: replace == with != in block_outpoint_touch in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2246:53: replace == with != in block_outpoint_touch in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2490:16: replace == with != in run_sp_scan in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2497:39: replace + with * in run_sp_scan in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2497:27: replace - with + in run_sp_scan in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2497:75: replace + with * in run_sp_scan in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2497:62: replace - with + in run_sp_scan in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2504:48: replace || with && in run_sp_scan in 4s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2545:61: replace >= with < in write_sp_scan_step in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:2565:15: replace > with >= in write_sp_scan_step in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:3048:54: replace && with || in settled_restatus_notes in 5s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:3057:7: replace > with >= in tick_forward in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:3081:15: replace > with >= in last_sent_outgrew in 4s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/server.rs:3788:54: replace != with == in dispatch_method in 5s build + 23s test
+MISSED   crates/rbitcoin-electrum/src/silent_scan.rs:122:23: replace > with >= in open_start in 110s build + 24s test
+MISSED   crates/rbitcoin-electrum/src/silent_scan.rs:154:38: replace / with % in height_before_time in 4s build + 24s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:228:7: replace < with <= in height_below_tip in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:308:35: replace + with - in block_txid_at in 4s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:330:10: replace > with >= in clamp_block_start in 4s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:435:29: replace + with - in block_txs_impl in 3s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:770:29: replace match guard asof.is_none() with true in tx_outspend in 4s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:840:29: replace match guard asof.is_none() with true in tx_outspends in 4s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:870:73: replace - with + in tx_outspends in 4s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1136:13: replace < with <= in gbt_cache_fresh in 5s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1144:75: replace < with <= in gbt_cache_hit in 3s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1939:16: replace && with || in page_keeps_absent_cursor in 105s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1939:32: replace > with >= in page_keeps_absent_cursor in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1973:19: replace > with >= in truncate_page in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2062:27: delete ! in multi_txs in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2677:56: replace / with % in test_accept_row_json in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2677:56: replace / with * in test_accept_row_json in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/internal.rs:628:18: replace > with >= in outspends_for_txid_opts in 103s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:499:44: replace * with + in 101s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:499:44: replace * with / in 3s build + 18s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:699:22: replace - with + in BodyGate::held in 3s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:1791:31: replace && with || in tx_status_reply in 3s build + 19s test
+MISSED   crates/rbitcoin-esplora/src/tx_json.rs:336:43: replace != with == in build_tx_json_pruned in 4s build + 19s test
