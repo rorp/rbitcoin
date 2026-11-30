@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 4431,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/mod.rs:488:9: replace PeerBookSession::pull_shared with ()",
+  "old_index": 5262,
+  "old_name": "crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1331:58: replace > with == in emit_confirm_reject",
   "new_cap_used": false,
-  "run_id": "46240362761",
+  "run_id": "46386506047",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 38837,
+  "old_remaining": 39867,
   "completed_new": 0,
-  "completed_old": 1861
+  "completed_old": 831
 }
