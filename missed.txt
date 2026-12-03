@@ -259,3 +259,33 @@ MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:80: replace > with == in Act
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2068:52: replace && with || in ActiveMempool::check_truc in 11s build + 71s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2728:24: delete ! in ActiveMempool::restore_victims in 11s build + 70s test
 MISSED   crates/rbitcoin-mempool/src/accept.rs:2881:18: replace || with && in ActiveMempool::remove_block_txids in 1s build + 1s test
+# 46980966562 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-mempool/src/fee_est.rs:157:19: replace > with >= in first_bucket_above in 10s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:75:50: replace / with % in 11s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:147:32: replace -= with += in PoolSequence::forget in 10s build + 72s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:147:32: replace -= with /= in PoolSequence::forget in 9s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:162:29: replace < with <= in PoolSequence::note_replacer_gone in 11s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:181:36: replace -= with += in PoolSequence::note_returned in 10s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:181:36: replace -= with /= in PoolSequence::note_returned in 10s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/sequence.rs:193:49: replace > with >= in PoolSequence::retract_evicted in 10s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:220:9: replace Mempool::slots_path -> PathBuf with Default::default() in 123s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:308:9: replace Mempool::clear_dirty with () in 11s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:472:9: replace Mempool::scan_live_body_bytes -> u64 with 0 in 9s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:472:9: replace Mempool::scan_live_body_bytes -> u64 with 1 in 11s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:474:54: replace * with + in Mempool::scan_live_body_bytes in 10s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:474:54: replace * with / in Mempool::scan_live_body_bytes in 10s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:475:32: replace != with == in Mempool::scan_live_body_bytes in 9s build + 72s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:507:37: replace - with + in Mempool::body_payload_len in 9s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:954:9: replace Mempool::promote_pending_slots with () in 126s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/store.rs:954:12: delete ! in Mempool::promote_pending_slots in 10s build + 71s test
+MISSED   crates/rbitcoin-net/src/broadcast_reject.rs:9:25: delete - in 113s build + 49s test
+MISSED   crates/rbitcoin-net/src/chain.rs:472:28: delete ! in Invalidated::keep_failed in 5s build + 20s test
+MISSED   crates/rbitcoin-net/src/chain.rs:523:9: replace HeaderTips::len -> usize with 0 in 6s build + 20s test
+MISSED   crates/rbitcoin-net/src/chain.rs:523:9: replace HeaderTips::len -> usize with 1 in 5s build + 21s test
+MISSED   crates/rbitcoin-net/src/chain.rs:538:9: replace HeaderTips::evict_one with () in 11s build + 20s test
+MISSED   crates/rbitcoin-net/src/chain.rs:550:9: replace HeaderTips::prevs -> impl Iterator<Item = BlockHash>+'_ with ::std::iter::empty() in 11s build + 20s test
+MISSED   crates/rbitcoin-net/src/chain.rs:612:44: replace || with && in has_reject_reason in 10s build + 21s test
+MISSED   crates/rbitcoin-net/src/chain.rs:631:9: replace || with && in mutated_copy_log_reason in 5s build + 20s test
+MISSED   crates/rbitcoin-net/src/chain.rs:637:9: replace || with && in mutated_copy_log_reason in 5s build + 21s test
+MISSED   crates/rbitcoin-net/src/chain.rs:769:51: replace * with + in 11s build + 21s test
+MISSED   crates/rbitcoin-net/src/chain.rs:769:46: replace * with + in 5s build + 20s test

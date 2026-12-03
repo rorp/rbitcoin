@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 9353,
-  "old_name": "crates/rbitcoin-mempool/src/accept.rs:2895:9: replace ActiveMempool::remove_for_block_with_utxo -> Result<usize, AcceptError> with Ok(1)",
+  "old_index": 11252,
+  "old_name": "crates/rbitcoin-net/src/chain.rs:993:9: replace || with && in held_branch_beats",
   "new_cap_used": false,
   "run_id": "46980966562",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39368,
+  "old_remaining": 38799,
   "completed_new": 0,
-  "completed_old": 1330
+  "completed_old": 1899
 }
