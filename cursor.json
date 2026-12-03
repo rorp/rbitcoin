@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 8023,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/progress.rs:580:18: replace += with -= in tip_hole_from_claim_ready",
+  "old_index": 9353,
+  "old_name": "crates/rbitcoin-mempool/src/accept.rs:2895:9: replace ActiveMempool::remove_for_block_with_utxo -> Result<usize, AcceptError> with Ok(1)",
   "new_cap_used": false,
-  "run_id": "46693954598",
+  "run_id": "46980966562",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39839,
+  "old_remaining": 39368,
   "completed_new": 0,
-  "completed_old": 859
+  "completed_old": 1330
 }

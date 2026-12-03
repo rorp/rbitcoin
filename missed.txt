@@ -210,3 +210,52 @@ MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1448:27: replace >= with < in s
 MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1448:51: replace >= with < in slow_confirm_phase in 3s build + 19s test
 MISSED   crates/rbitcoin-ibd/src/ibd/perf_log.rs:1448:71: replace >= with < in slow_confirm_phase in 3s build + 19s test
 MISSED   crates/rbitcoin-ibd/src/ibd/progress.rs:487:30: replace && with || in log_progress_tick in 2s build + 16s test
+# 46980966562 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:62:41: replace != with == in IbdReorgState::hold_body in 98s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:516:34: replace == with != in extend_valid_header_tip in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:573:80: replace > with >= in maybe_rewind_to_best_work_n in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:661:55: replace > with >= in select_heavier_path in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/reorg.rs:730:14: replace > with >= in prepare_header_rewind_at in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:335:16: replace < with <= in MutatedCopies::keeps_off in 98s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:680:13: replace + with - in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:680:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:679:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:679:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:678:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:678:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:677:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:677:13: replace + with * in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:676:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:676:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:675:13: replace + with - in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:675:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:674:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:672:13: replace + with - in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:672:13: replace + with * in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:671:13: replace + with - in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:669:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:668:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:667:13: replace + with - in IbdWorkState::map_bytes in 3s build + 18s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:667:13: replace + with * in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:668:40: replace * with + in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:668:40: replace * with / in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:680:45: replace * with + in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:680:45: replace * with / in IbdWorkState::map_bytes in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:817:9: replace HeightIndex::heap_bytes -> u64 with 0 in 4s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:817:9: replace HeightIndex::heap_bytes -> u64 with 1 in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:946:63: replace < with <= in HeightIndex::retain_outside in 99s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with + in HeightIndex::retain_outside in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:948:81: replace - with / in HeightIndex::retain_outside in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/state.rs:959:30: replace < with <= in HeightIndex::retain_outside in 3s build + 17s test
+MISSED   crates/rbitcoin-log/src/category.rs:120:46: replace | with ^ in update_categories in 133s build + 90s test
+MISSED   crates/rbitcoin-log/src/category.rs:121:47: replace | with ^ in update_categories in 14s build + 89s test
+MISSED   crates/rbitcoin-log/src/category.rs:122:34: replace | with ^ in update_categories in 14s build + 90s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:327:18: delete ! in trust_script_reason in 124s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:860:35: replace != with == in ActiveMempool::settle_tentative in 1s build + 1s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:861:13: delete ! in ActiveMempool::settle_tentative in 1s build + 1s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:58: replace || with && in ActiveMempool::maybe_compact in 11s build + 72s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:37: replace > with == in ActiveMempool::maybe_compact in 10s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:1248:80: replace > with == in ActiveMempool::maybe_compact in 10s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2068:52: replace && with || in ActiveMempool::check_truc in 11s build + 71s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2728:24: delete ! in ActiveMempool::restore_victims in 11s build + 70s test
+MISSED   crates/rbitcoin-mempool/src/accept.rs:2881:18: replace || with && in ActiveMempool::remove_block_txids in 1s build + 1s test
