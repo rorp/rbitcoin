@@ -289,3 +289,18 @@ MISSED   crates/rbitcoin-net/src/chain.rs:631:9: replace || with && in mutated_c
 MISSED   crates/rbitcoin-net/src/chain.rs:637:9: replace || with && in mutated_copy_log_reason in 5s build + 21s test
 MISSED   crates/rbitcoin-net/src/chain.rs:769:51: replace * with + in 11s build + 21s test
 MISSED   crates/rbitcoin-net/src/chain.rs:769:46: replace * with + in 5s build + 20s test
+# 47243874413 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-net/src/chain.rs:1288:33: replace || with && in ChainHub::maintain_pool_after_ibd in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/chain.rs:1714:12: delete ! in ChainHub::chaintips in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3219:28: replace && with || in ChainHub::invalidate_block_inner in 9s build + 59s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3263:13: replace || with && in ChainHub::reconsider_block_inner in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3637:61: replace != with == in ChainHub::accept_incoming in 119s build + 58s test
+MISSED   crates/rbitcoin-net/src/chain.rs:3698:42: replace && with || in ChainHub::accept_incoming in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4227:47: replace || with && in ChainHub::rewind_to_height_checked in 5s build + 25s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4227:31: replace != with == in ChainHub::rewind_to_height_checked in 5s build + 27s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4227:66: replace != with == in ChainHub::rewind_to_height_checked in 5s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4444:74: replace > with >= in ChainHub::held_heavier_branch in 6s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4511:40: replace || with && in ChainHub::equal_work_sibling in 5s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4517:42: replace || with && in ChainHub::equal_work_sibling in 6s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4542:13: replace && with || in ChainHub::hold_body in 5s build + 26s test
+MISSED   crates/rbitcoin-net/src/chain.rs:4541:13: replace && with || in ChainHub::hold_body in 5s build + 25s test
