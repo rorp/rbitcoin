@@ -304,3 +304,24 @@ MISSED   crates/rbitcoin-net/src/chain.rs:4511:40: replace || with && in ChainHu
 MISSED   crates/rbitcoin-net/src/chain.rs:4517:42: replace || with && in ChainHub::equal_work_sibling in 6s build + 26s test
 MISSED   crates/rbitcoin-net/src/chain.rs:4542:13: replace && with || in ChainHub::hold_body in 5s build + 26s test
 MISSED   crates/rbitcoin-net/src/chain.rs:4541:13: replace && with || in ChainHub::hold_body in 5s build + 25s test
+# 47243874413 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-net/src/chain.rs:5139:9: replace ChainHub::take_header_contextual_checks -> u64 with 1 in 82s build + 43s test
+MISSED   crates/rbitcoin-net/src/chain.rs:5189:9: replace ChainHub::take_tip_wtx_scans -> u64 with 1 in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/codec.rs:104:9: replace FramedMessage::is_inv_like -> bool with false in 79s build + 43s test
+MISSED   crates/rbitcoin-net/src/codec.rs:106:13: replace || with && in FramedMessage::is_inv_like in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/codec.rs:105:13: replace || with && in FramedMessage::is_inv_like in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:68:54: replace == with != in select_inbound_eviction in 79s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:70:29: replace += with *= in select_inbound_eviction in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:81:20: replace || with && in select_inbound_eviction in 5s build + 42s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:81:15: replace > with < in select_inbound_eviction in 5s build + 42s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:81:26: replace == with != in select_inbound_eviction in 5s build + 42s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:179:30: replace < with <= in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:180:47: replace > with == in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:184:46: replace / with % in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:184:46: replace / with * in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:184:33: replace - with + in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:202:31: replace - with / in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:203:21: replace > with == in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:209:24: replace -= with += in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:209:24: replace -= with /= in protect_by_ratio in 5s build + 43s test
+MISSED   crates/rbitcoin-net/src/eviction.rs:212:12: delete ! in protect_by_ratio in 5s build + 43s test
