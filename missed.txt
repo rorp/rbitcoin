@@ -325,3 +325,15 @@ MISSED   crates/rbitcoin-net/src/eviction.rs:203:21: replace > with == in protec
 MISSED   crates/rbitcoin-net/src/eviction.rs:209:24: replace -= with += in protect_by_ratio in 5s build + 43s test
 MISSED   crates/rbitcoin-net/src/eviction.rs:209:24: replace -= with /= in protect_by_ratio in 5s build + 43s test
 MISSED   crates/rbitcoin-net/src/eviction.rs:212:12: delete ! in protect_by_ratio in 5s build + 43s test
+# 47499217140 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-net/src/fee_look.rs:75:44: replace != with == in tx_fee_exceeds_max in 113s build + 56s test
+MISSED   crates/rbitcoin-net/src/fee_look.rs:120:29: replace != with == in package_tx_fee_exceeds_max in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:56:30: replace && with || in TokenBucket::refill in 115s build + 56s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:56:23: replace > with >= in TokenBucket::refill in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:56:44: replace < with <= in TokenBucket::refill in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:144:55: replace > with >= in InvBucket::avail in 7s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:144:83: replace > with >= in InvBucket::avail in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:154:9: replace InvBucket::shrink_if_idle with () in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:154:63: replace > with == in InvBucket::shrink_if_idle in 9s build + 56s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:154:63: replace > with < in InvBucket::shrink_if_idle in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/inv_bucket.rs:154:63: replace > with >= in InvBucket::shrink_if_idle in 8s build + 57s test
