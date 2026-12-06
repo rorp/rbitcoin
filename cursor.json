@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 13613,
-  "old_name": "crates/rbitcoin-net/src/peer.rs:1035:9: replace AddrTokenBucket::take -> usize with 0",
+  "old_index": 14379,
+  "old_name": "crates/rbitcoin-net/src/peer.rs:6865:9: replace && with || in on_block",
   "new_cap_used": false,
-  "run_id": "47499217140",
+  "run_id": "47626663760",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40153,
+  "old_remaining": 39932,
   "completed_new": 0,
-  "completed_old": 545
+  "completed_old": 766
 }
