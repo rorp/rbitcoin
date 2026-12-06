@@ -408,3 +408,48 @@ MISSED   crates/rbitcoin-net/src/peer.rs:6450:16: replace != with == in set_no_b
 MISSED   crates/rbitcoin-net/src/peer.rs:6525:8: delete ! in forget_no_base in 3s build + 16s test
 MISSED   crates/rbitcoin-net/src/peer.rs:6691:51: delete ! in ask_other_hb_for_block in 4s build + 16s test
 MISSED   crates/rbitcoin-net/src/peer.rs:6780:17: replace && with || in on_headers in 4s build + 17s test
+# 47626663760 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-net/src/peer.rs:6980:9: delete match arm NetError::Mutated(s) | NetError::Consensus(s) in accept_mutated_log_reason in 115s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6981:9: delete match arm NetError::Rules(err) in accept_mutated_log_reason in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6982:9: delete match arm NetError::ConnectFailed{rules:Some(err), ..} in accept_mutated_log_reason in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:6985:9: delete match arm NetError::ConnectFailed{msg, ..} in accept_mutated_log_reason in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7013:19: replace match guard net_error_is_store_not_found(&e) with false in finish_block_accept in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7389:40: replace match guard !net_error_is_store_not_found(&e) with true in apply_cmpct_accept in 9s build + 56s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7389:40: replace match guard !net_error_is_store_not_found(&e) with false in apply_cmpct_accept in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7389:40: delete ! in apply_cmpct_accept in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7417:16: delete ! in apply_cmpct_accept in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:7862:44: replace && with || in on_tx in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8535:58: replace + with - in PathWorkMemo::entries in 9s build + 56s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8678:13: replace && with || in PathWorkMemo::path_connects_in in 118s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8698:27: replace >= with < in PathWorkMemo::path_fails_claimed_pow in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8714:21: replace == with != in PathWorkMemo::path_fails_claimed_pow in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8748:56: replace < with <= in PathWorkMemo::better_path_connects_in in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8775:36: replace match guard path.len() + 1 >= PENDING_WALK_LIMIT with false in memo_path_work in 18s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8775:47: replace + with * in memo_path_work in 18s build + 56s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8791:22: replace + with * in memo_path_work in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8795:31: replace + with * in memo_path_work in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:8962:31: replace || with && in header_connects in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9063:21: replace != with == in any_header_path_meets_minwork_in in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9102:33: replace || with && in header_path_above in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9224:54: replace || with && in compact_unsolicited_reconstruct in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9274:63: replace || with && in outbound_feefilter_sats in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9274:21: replace == with != in outbound_feefilter_sats in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9281:37: delete ! in outbound_feefilter_sats in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9401:13: replace && with || in drain_pending in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9400:13: replace && with || in drain_pending in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9399:13: replace && with || in drain_pending in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9398:13: replace && with || in drain_pending in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9397:33: replace != with == in drain_pending in 10s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9398:16: delete ! in drain_pending in 9s build + 59s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9399:16: delete ! in drain_pending in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9401:16: delete ! in drain_pending in 9s build + 59s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9467:27: replace match guard net_error_is_store_not_found(&e) with true in drain_pending_once in 20s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9467:27: replace match guard net_error_is_store_not_found(&e) with false in drain_pending_once in 20s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9559:39: replace == with != in tx_from_stored_block in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9587:22: replace < with == in payload_tx_count in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9587:22: replace < with > in payload_tx_count in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/peer.rs:9587:22: replace < with <= in payload_tx_count in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/peers.rs:62:65: replace + with * in outbound_msg_bytes in 4s build + 25s test
+MISSED   crates/rbitcoin-net/src/peers.rs:98:9: replace + with - in compact_block_len in 4s build + 25s test
+MISSED   crates/rbitcoin-net/src/peers.rs:228:9: replace CappedSet<T>::is_empty -> bool with true in 4s build + 26s test
+MISSED   crates/rbitcoin-net/src/peers.rs:228:9: replace CappedSet<T>::is_empty -> bool with false in 4s build + 25s test

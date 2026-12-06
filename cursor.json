@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 14379,
-  "old_name": "crates/rbitcoin-net/src/peer.rs:6865:9: replace && with || in on_block",
+  "old_index": 14884,
+  "old_name": "crates/rbitcoin-net/src/peers.rs:265:9: replace PeerConnType::as_str -> &'static str with \"\"",
   "new_cap_used": false,
   "run_id": "47626663760",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39932,
+  "old_remaining": 40193,
   "completed_new": 0,
-  "completed_old": 766
+  "completed_old": 505
 }
