@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 16151,
-  "old_name": "crates/rbitcoin-net/src/seeds.rs:602:24: delete ! in AddrMan::take_dial_candidates_net",
+  "old_index": 16588,
+  "old_name": "crates/rbitcoin-net/src/tip_accept.rs:252:33: replace == with != in take_lane_exemption",
   "new_cap_used": false,
-  "run_id": "47785180364",
+  "run_id": "48048265838",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40031,
+  "old_remaining": 40261,
   "completed_new": 0,
-  "completed_old": 667
+  "completed_old": 437
 }
