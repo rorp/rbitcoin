@@ -684,3 +684,30 @@ MISSED   crates/rbitcoin-net/src/v1.rs:140:16: replace > with >= in V1Reader<R>:
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with == in V1Writer<W>::write_contents in 7s build + 50s test
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with > in V1Writer<W>::write_contents in 8s build + 50s test
 MISSED   crates/rbitcoin-net/src/v1.rs:165:39: replace < with <= in V1Writer<W>::write_contents in 7s build + 50s test
+# 48296961830 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-net/src/v2.rs:386:37: replace > with >= in V2SessionReader<R>::read_packet in 115s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:570:44: replace == with != in command_from_12 in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:43: replace match guard gh.locator_hashes.len() > MAX_LOCATOR_SZ with false in encode_v2_contents in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:42: replace match guard gb.locator_hashes.len() > MAX_LOCATOR_SZ with false in encode_v2_contents in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:67: replace > with == in encode_v2_contents in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:587:67: replace > with >= in encode_v2_contents in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:66: replace > with == in encode_v2_contents in 9s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:590:66: replace > with >= in encode_v2_contents in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:597:9: delete match arm NetworkMessage::Unknown{command, ..} in encode_v2_contents in 14s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:601:19: replace > with == in encode_v2_contents in 15s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:601:19: replace > with >= in encode_v2_contents in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:677:22: replace > with == in framed_payload in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/v2.rs:677:22: replace > with >= in framed_payload in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/v2.rs:863:24: replace && with || in bip324_halves in 9s build + 58s test
+MISSED   crates/rbitcoin-net/src/versionbits_warn.rs:91:42: replace || with && in UnknownBitsScan::advance in 116s build + 57s test
+MISSED   crates/rbitcoin-net/src/write_deadline.rs:82:27: replace > with >= in WriteDeadline<S>::drain in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/write_deadline.rs:158:9: replace <impl AsyncWrite for WriteDeadline<S>>::is_write_vectored -> bool with true in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/write_deadline.rs:158:9: replace <impl AsyncWrite for WriteDeadline<S>>::is_write_vectored -> bool with false in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:125:34: replace match guard Some(old) == p.anchors.last().map(|a| a.1) with true in ChainHub::publish_ibd_header_tip in 117s build + 58s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:126:27: replace <= with > in ChainHub::publish_ibd_header_tip in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:219:13: delete match arm (None, other) in ChainHub::refresh_header_report in 17s build + 57s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:313:12: delete ! in ChainHub::note_header_tip in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:335:25: replace != with == in ChainHub::refresh_stored_header_tip in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:387:25: replace != with == in ChainHub::stored_header_prefix in 8s build + 58s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:407:21: replace <= with > in ChainHub::stored_hash_at in 8s build + 57s test
+MISSED   crates/rbitcoin-net/src/header_report.rs:439:31: replace != with == in ChainHub::check_ibd_header_proof in 8s build + 57s test
