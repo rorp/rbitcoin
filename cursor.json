@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 19120,
-  "old_name": "crates/rbitcoin-node/src/lock.rs:20:9: replace <impl Drop for DirLocks>::drop with ()",
+  "old_index": 20430,
+  "old_name": "crates/rbitcoin-query/src/lib.rs:1400:9: replace Query::seqsigwit_ram_threshold_bytes -> u64 with 0",
   "new_cap_used": false,
   "run_id": "48573005550",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39968,
+  "old_remaining": 39388,
   "completed_new": 0,
-  "completed_old": 730
+  "completed_old": 1310
 }
