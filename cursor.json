@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 20430,
-  "old_name": "crates/rbitcoin-query/src/lib.rs:1400:9: replace Query::seqsigwit_ram_threshold_bytes -> u64 with 0",
+  "old_index": 21108,
+  "old_name": "crates/rbitcoin-query/src/archive.rs:101:28: replace += with -= in PackedBlockOuts::from_block",
   "new_cap_used": false,
-  "run_id": "48573005550",
+  "run_id": "48817841126",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39388,
+  "old_remaining": 40020,
   "completed_new": 0,
-  "completed_old": 1310
+  "completed_old": 678
 }
