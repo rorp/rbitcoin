@@ -1369,3 +1369,72 @@ MISSED   crates/rbitcoin-query/src/sh_degraded.rs:506:32: replace == with != in 
 MISSED   crates/rbitcoin-query/src/sh_degraded.rs:515:9: replace Query::sh_replacement_head_published -> bool with true in 2s build + 8s test
 MISSED   crates/rbitcoin-query/src/sh_degraded.rs:519:32: replace == with != in Query::sh_replacement_head_published in 1s build + 8s test
 MISSED   crates/rbitcoin-query/src/sh_degraded.rs:531:31: replace || with && in Query::settle_sh_marker_after_finalize in 1s build + 8s test
+# 49118011461 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-query/src/soft_densify.rs:27:35: replace && with || in soft_confirm_window_n in 92s build + 64s test
+MISSED   crates/rbitcoin-query/src/soft_densify.rs:27:41: replace > with >= in soft_confirm_window_n in 9s build + 65s test
+MISSED   crates/rbitcoin-query/src/soft_densify.rs:65:19: replace < with == in soft_densify_band_hi in 11s build + 62s test
+MISSED   crates/rbitcoin-query/src/soft_densify.rs:65:19: replace < with <= in soft_densify_band_hi in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/soft_densify.rs:76:24: replace match guard h >= path_lo with true in soft_densify_band_hi in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:54:35: replace < with <= in wave_join_is_dense in 94s build + 63s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:86:33: replace || with && in thin_join_txids_and_loc in 10s build + 61s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:156:47: replace > with >= in thin_tweak_height_plans in 10s build + 61s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:257:37: replace || with && in Query::refuse_adding_prune_with_tweaks in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:264:16: replace < with == in Query::refuse_adding_prune_with_tweaks in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:264:16: replace < with <= in Query::refuse_adding_prune_with_tweaks in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:317:38: replace < with <= in Query::witnessed_pruneheight in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:353:56: replace < with == in Query::tweak_seal_blocks_prune in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:353:56: replace < with > in Query::tweak_seal_blocks_prune in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:353:56: replace < with <= in Query::tweak_seal_blocks_prune in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:362:9: replace Query::refuse_prune_advance_past_tweaks -> Result<(), QueryError> with Ok(()) in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:362:12: delete ! in Query::refuse_prune_advance_past_tweaks in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:482:18: replace != with == in Query::repair_sp_tweaks in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/sp_tweaks.rs:870:68: delete ! in Query::block_sp_outpoints in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:106:9: replace <impl Drop for SpendSync>::drop with () in 96s build + 63s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:126:25: replace == with != in run in 9s build + 65s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:135:58: replace || with && in run in 11s build + 63s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:135:69: replace >= with < in run in 11s build + 63s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:136:21: delete ! in run in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:168:19: delete ! in run in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/spend_sync.rs:178:16: delete ! in run in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:174:9: delete field resolved from struct ExternalParentStamp expression in external_parent_stamp in 102s build + 64s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:175:9: delete field idents from struct ExternalParentStamp expression in external_parent_stamp in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:174:64: replace / with % in external_parent_stamp in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:174:64: replace / with * in external_parent_stamp in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:259:32: replace == with != in stamp_external_parents in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:262:32: replace <= with > in stamp_external_parents in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:358:58: replace || with && in fill_missing_parent_ranges in 10s build + 65s test
+MISSED   crates/rbitcoin-query/src/stamp.rs:358:33: replace || with && in fill_missing_parent_ranges in 11s build + 63s test
+MISSED   crates/rbitcoin-query/src/testutil.rs:122:39: replace && with || in <impl FixtureChain for Query>::commit_class_a_only in 103s build + 65s test
+MISSED   crates/rbitcoin-query/src/testutil.rs:222:25: replace / with * in sh_join_slot_over_16mib in 10s build + 65s test
+MISSED   crates/rbitcoin-query/src/testutil.rs:222:18: replace - with + in sh_join_slot_over_16mib in 10s build + 65s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:121:40: replace < with <= in WriteCreateLocRam::covering_height in 98s build + 65s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:125:68: replace < with > in WriteCreateLocRam::covering_height in 10s build + 64s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:125:48: replace - with / in WriteCreateLocRam::covering_height in 11s build + 64s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:150:60: replace - with + in WriteCreateLocRam::rebuild_covers in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:150:60: replace - with / in WriteCreateLocRam::rebuild_covers in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:185:29: replace > with >= in WriteCreateLocRam::drop_from_height in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/write_create_loc.rs:213:5: replace clear with () in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:34:42: replace + with * in test_phase::tl_note_cold_why_txid_mismatch in 96s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:42:42: replace + with - in test_phase::tl_note_cold_why_vout_miss in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:42:42: replace + with * in test_phase::tl_note_cold_why_vout_miss in 10s build + 64s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:54:9: replace test_phase::sample_tl_batch_cold_n_and_reset -> (u64, u64) with (1, 0) in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:345:18: replace > with >= in assemble_non_cb_tx in 94s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:557:14: replace - with / in add_spent_value in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:879:22: replace > with < in contiguous_create_spans in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:963:13: replace || with && in structural_load_durable_spent in 9s build + 62s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:1296:9: replace && with || in reject_bip30_unspent_overwrite in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:1428:40: replace || with && in bip34_ancestry_skips_bip30 in 8s build + 62s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:1457:19: replace < with <= in EarlierIndex::earlier_than in 8s build + 62s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:1539:40: replace || with && in resolve_prevout in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/block_pipeline.rs:1539:43: delete ! in resolve_prevout in 10s build + 62s test
+MISSED   crates/rbitcoin-query/src/confirm_error.rs:25:9: replace <impl std::error::Error for ConfirmError>::source -> Option<&(dyn std::error::Error +'static)> with None in 96s build + 62s test
+MISSED   crates/rbitcoin-query/src/confirm_error.rs:57:9: replace ConfirmError::rules -> Option<&ConsensusError> with None in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:401:25: replace == with != in ordered_failure in 99s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:433:12: delete ! in <impl Drop for RePublishLoser<'_>>::drop in 9s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:562:13: replace run_pair_loads::<impl Drop for PairPublisher>::drop with () in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:628:36: delete ! in run_pair_loads in 9s build + 65s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:643:39: replace - with + in run_pair_loads in 9s build + 64s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with + in run_pair_loads in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:655:27: replace - with / in run_pair_loads in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:933:30: replace / with % in trust_log_fresh in 10s build + 63s test
+MISSED   crates/rbitcoin-query/src/confirm_run/mod.rs:933:30: replace / with * in trust_log_fresh in 9s build + 63s test

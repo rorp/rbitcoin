@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 23247,
-  "old_name": "crates/rbitcoin-query/src/sh_degraded.rs:607:12: delete ! in Query::rebuild_sh_if_degraded",
+  "old_index": 24217,
+  "old_name": "crates/rbitcoin-query/src/convert.rs:8:5: replace header_to_record -> HeaderRecord with Default::default()",
   "new_cap_used": false,
-  "run_id": "48989334676",
+  "run_id": "49118011461",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39936,
+  "old_remaining": 39728,
   "completed_new": 0,
-  "completed_old": 762
+  "completed_old": 970
 }
