@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 25719,
-  "old_name": "crates/rbitcoin-rpc/src/server.rs:801:48: replace + with - in satisfy_one_http_wait",
+  "old_index": 27265,
+  "old_name": "crates/rbitcoin-store/src/array_table.rs:233:23: replace % with / in copy_bit_bytes",
   "new_cap_used": false,
   "run_id": "49314958794",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39833,
+  "old_remaining": 39152,
   "completed_new": 0,
-  "completed_old": 865
+  "completed_old": 1546
 }
