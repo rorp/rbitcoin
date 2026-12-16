@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 28487,
-  "old_name": "crates/rbitcoin-store/src/binary_fuse8.rs:314:37: replace ^= with &= in BinaryFuse8::try_from_keys",
+  "old_index": 29112,
+  "old_name": "crates/rbitcoin-store/src/bulk_io.rs:75:5: replace io_uring_enabled -> bool with true",
   "new_cap_used": false,
-  "run_id": "49632245867",
+  "run_id": "49790786555",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39924,
+  "old_remaining": 40073,
   "completed_new": 0,
-  "completed_old": 774
+  "completed_old": 625
 }
