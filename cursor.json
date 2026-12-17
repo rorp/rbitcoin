@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 30572,
-  "old_name": "crates/rbitcoin-store/src/delta_loc.rs:448:48: replace - with + in DeltaLoc::stage",
+  "old_index": 31100,
+  "old_name": "crates/rbitcoin-store/src/fuse8_filter.rs:49:9: replace SealedFuse8::build -> Result<Self, StoreError> with Ok(Default::default())",
   "new_cap_used": false,
   "run_id": "49993688519",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39809,
+  "old_remaining": 40170,
   "completed_new": 0,
-  "completed_old": 889
+  "completed_old": 528
 }
