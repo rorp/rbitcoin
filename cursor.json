@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 29683,
-  "old_name": "crates/rbitcoin-store/src/class_a_pages.rs:118:24: replace || with && in parse_tail",
+  "old_index": 30572,
+  "old_name": "crates/rbitcoin-store/src/delta_loc.rs:448:48: replace - with + in DeltaLoc::stage",
   "new_cap_used": false,
-  "run_id": "49790786555",
+  "run_id": "49993688519",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40127,
+  "old_remaining": 39809,
   "completed_new": 0,
-  "completed_old": 571
+  "completed_old": 889
 }
