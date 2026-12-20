@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 34068,
-  "old_name": "crates/rbitcoin-store/src/scripthash_head.rs:863:26: replace + with - in SlotPageCache<'a>::try_insert",
+  "old_index": 34843,
+  "old_name": "crates/rbitcoin-store/src/scripthash_pages.rs:326:14: replace & with ^ in sh_page_stream_tail",
   "new_cap_used": false,
   "run_id": "50587038154",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40102,
+  "old_remaining": 39923,
   "completed_new": 0,
-  "completed_old": 596
+  "completed_old": 775
 }
