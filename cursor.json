@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 35733,
-  "old_name": "crates/rbitcoin-store/src/spend_annotate.rs:32:5: replace decide_annotate -> Result<AnnotateOp, StoreError> with Ok(Default::default())",
+  "old_index": 36367,
+  "old_name": "crates/rbitcoin-store/src/spend_delta.rs:1732:65: replace > with == in SpendPageLog::at_edge_cap",
   "new_cap_used": false,
   "run_id": "50742172939",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39808,
+  "old_remaining": 40064,
   "completed_new": 0,
-  "completed_old": 890
+  "completed_old": 634
 }
