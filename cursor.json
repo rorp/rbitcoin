@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 36367,
-  "old_name": "crates/rbitcoin-store/src/spend_delta.rs:1732:65: replace > with == in SpendPageLog::at_edge_cap",
+  "old_index": 36948,
+  "old_name": "crates/rbitcoin-store/src/spender_table.rs:28:5: replace spent_ovf_path -> Result<std::path::PathBuf, StoreError> with Ok(Default::default())",
   "new_cap_used": false,
-  "run_id": "50742172939",
+  "run_id": "50996141219",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40064,
+  "old_remaining": 40117,
   "completed_new": 0,
-  "completed_old": 634
+  "completed_old": 581
 }
