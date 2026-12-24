@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 38798,
-  "old_name": "crates/rbitcoin-store/src/txid_body.rs:26:53: replace / with %",
+  "old_index": 39473,
+  "old_name": "crates/rbitcoin-store/src/var_table.rs:34:9: replace PreparedAppend::aligned_lens -> Vec<u64> with vec![]",
   "new_cap_used": false,
-  "run_id": "51266986762",
+  "run_id": "51529319614",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40421,
+  "old_remaining": 40023,
   "completed_new": 0,
-  "completed_old": 277
+  "completed_old": 675
 }
