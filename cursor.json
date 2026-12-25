@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 1002,
-  "old_name": "crates/rbitcoin-consensus/src/regtest_pad.rs:28:5: replace grind_regtest_pow with ()",
+  "old_index": 3550,
+  "old_name": "crates/rbitcoin-electrum/src/unspent.rs:24:5: replace scripthash_utxos_with_mempool_slot -> Result<Vec<ScriptHashUtxo>, QueryError> with Ok(vec![])",
   "new_cap_used": false,
   "run_id": "51743628103",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39224,
+  "old_remaining": 38150,
   "completed_new": 0,
-  "completed_old": 1474
+  "completed_old": 2548
 }
