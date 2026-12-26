@@ -4074,3 +4074,16 @@ MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:305:22: replace -= with += in BodyP
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with == in ConfirmFeed::set_unproven_bounds in 2s build + 11s test
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with < in ConfirmFeed::set_unproven_bounds in 2s build + 10s test
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with >= in ConfirmFeed::set_unproven_bounds in 2s build + 10s test
+# 51910589606 2 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:551:17: replace || with && in ConfirmFeed::finish_inner in 82s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:629:40: replace <= with > in ConfirmFeed::clear in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1144:65: delete ! in rewind_after_load_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1213:5: replace take_lookup_wave_faults -> u64 with 0 in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1213:5: replace take_lookup_wave_faults -> u64 with 1 in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:1550:13: replace < with <= in split_wave_into_load_batches_kind in 83s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3426:84: replace != with == in spawn_confirm_engine in 4s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3682:25: replace > with >= in take_unproven_lead_at in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3685:30: replace > with >= in take_unproven_lead_at in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3711:19: replace > with >= in take_unproven_lead_at in 84s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1156:21: replace && with || in answer_probe in 2s build + 12s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1181:21: replace match guard headers.is_empty() with false in answer_probe in 2s build + 12s test
