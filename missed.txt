@@ -4008,3 +4008,69 @@ MISSED   crates/rbitcoin-electrum/src/silent_scan.rs:122:23: replace > with >= i
 MISSED   crates/rbitcoin-electrum/src/silent_scan.rs:154:38: replace / with % in height_before_time in 3s build + 21s test
 MISSED   crates/rbitcoin-electrum/src/tweaks.rs:272:14: replace > with == in remaining_notify_lines in 1s build + 5s test
 MISSED   crates/rbitcoin-electrum/src/tweaks.rs:272:14: replace > with >= in remaining_notify_lines in 1s build + 5s test
+# 51910589606 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:228:7: replace < with <= in height_below_tip in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:308:35: replace + with - in block_txid_at in 3s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:330:10: replace > with >= in clamp_block_start in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:435:29: replace + with - in block_txs_impl in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:770:29: replace match guard asof.is_none() with true in tx_outspend in 3s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:840:29: replace match guard asof.is_none() with true in tx_outspends in 3s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:870:73: replace - with + in tx_outspends in 3s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1074:53: replace == with != in outspend_slot in 4s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1136:13: replace < with <= in gbt_cache_fresh in 3s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1144:75: replace < with <= in gbt_cache_hit in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1939:16: replace && with || in page_keeps_absent_cursor in 75s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1939:32: replace > with >= in page_keeps_absent_cursor in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:1973:19: replace > with >= in truncate_page in 2s build + 15s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2062:27: delete ! in multi_txs in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2677:56: replace / with % in test_accept_row_json in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/handlers.rs:2677:56: replace / with * in test_accept_row_json in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/internal.rs:628:18: replace > with >= in outspends_for_txid_opts in 73s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:499:44: replace * with + in 71s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:499:44: replace * with / in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:699:22: replace - with + in BodyGate::held in 2s build + 16s test
+MISSED   crates/rbitcoin-esplora/src/server.rs:1791:31: replace && with || in tx_status_reply in 2s build + 15s test
+MISSED   crates/rbitcoin-esplora/src/tx_json.rs:336:43: replace != with == in build_tx_json_pruned in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:552:29: replace && with || in full_outbound_slots in 72s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:558:19: replace && with || in header_path_empty in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:558:22: delete ! in header_path_empty in 2s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:563:32: replace + with - in sleep_unless_cancelled in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:905:25: replace || with && in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1042:70: replace && with || in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1042:40: replace > with == in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1042:40: replace > with < in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1042:40: replace > with >= in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1132:53: replace || with && in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1132:86: replace == with != in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1145:27: replace += with *= in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1148:90: replace > with == in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1149:26: replace > with == in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1155:46: replace && with || in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1155:41: replace == with != in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1155:62: replace != with == in ibd_cancellable in 3s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1176:46: replace == with != in ibd_cancellable in 4s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1185:17: replace && with || in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1184:17: replace && with || in ibd_cancellable in 3s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1183:17: replace && with || in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1182:17: replace && with || in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1182:28: replace < with <= in ibd_cancellable in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1192:68: replace && with || in ibd_cancellable in 3s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/mod.rs:1240:38: replace >= with < in ibd_cancellable in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:622:16: replace || with && in collect_height_band in 70s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with + in collect_height_band in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:626:67: replace - with / in collect_height_band in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with + in rewind_densify_scan_lo in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/assign.rs:670:73: replace - with / in rewind_densify_scan_lo in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:97:43: replace -= with += in BodyPresence::unnote in 71s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:97:43: replace -= with /= in BodyPresence::unnote in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:45: replace -= with += in BodyPresence::unnote in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:98:45: replace -= with /= in BodyPresence::unnote in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:241:9: replace BodyPresence::heap_bytes -> u64 with 0 in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:241:9: replace BodyPresence::heap_bytes -> u64 with 1 in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:243:13: replace + with - in BodyPresence::heap_bytes in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:243:13: replace + with * in BodyPresence::heap_bytes in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:304:22: replace -= with += in BodyPresence::hygiene_retain in 2s build + 15s test
+MISSED   crates/rbitcoin-ibd/src/ibd/body.rs:305:22: replace -= with += in BodyPresence::hygiene_retain in 2s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with == in ConfirmFeed::set_unproven_bounds in 2s build + 11s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with < in ConfirmFeed::set_unproven_bounds in 2s build + 10s test
+MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:343:44: replace > with >= in ConfirmFeed::set_unproven_bounds in 2s build + 10s test
