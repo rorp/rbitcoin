@@ -4087,3 +4087,46 @@ MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3685:30: replace > with >= i
 MISSED   crates/rbitcoin-ibd/src/ibd/confirm/mod.rs:3711:19: replace > with >= in take_unproven_lead_at in 84s build + 17s test
 MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1156:21: replace && with || in answer_probe in 2s build + 12s test
 MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1181:21: replace match guard headers.is_empty() with false in answer_probe in 2s build + 12s test
+# 52069728696 1 ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1344:14: replace > with == in log_learned_addrs in 91s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1414:47: replace != with == in take_confirm_events in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1623:29: replace && with || in finish_deferred_archived_clear in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1741:24: replace && with || in apply_soft_wire_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1763:22: replace && with || in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1763:15: replace > with == in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1763:15: replace > with < in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1763:15: replace > with >= in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1771:73: replace && with || in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1771:12: delete ! in evict_off_path_suffix in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1863:35: replace != with == in abandon_unwritable_sibling in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1886:28: replace && with || in cap_tracked in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:1886:21: replace >= with < in cap_tracked in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2160:35: replace != with == in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2169:39: replace == with != in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2181:12: delete ! in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2191:60: replace && with || in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2191:13: delete ! in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2191:63: delete ! in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/events/mod.rs:2193:20: replace || with && in apply_consensus_invalid_reject in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:292:9: replace HeaderWalk::has_checkpoints -> bool with false in 92s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:335:36: replace || with && in HeaderWalk::indexed_band_end in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:613:41: delete ! in log_status in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:709:33: replace > with < in settle_walk_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:710:81: replace || with && in settle_walk_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:713:40: replace == with != in settle_walk_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:762:9: replace || with && in probe_unprobed_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:763:56: replace < with <= in probe_unprobed_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:771:37: replace > with >= in probe_unprobed_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:835:29: replace == with != in forget_walk_peer in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:938:12: delete ! in apply_split_confirms in 90s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1154:32: replace == with != in refuse_invalid_linked in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1574:35: replace == with != in peer_net in 3s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1675:37: replace && with || in advance_tip in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1832:34: replace < with == in promote_challenger in 85s build + 16s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1832:34: replace < with > in promote_challenger in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1832:34: replace < with <= in promote_challenger in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1874:15: replace > with < in drop_queue_above in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1874:27: delete ! in drop_queue_above in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:1946:25: replace == with != in known in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2177:30: replace <= with > in adopt_heavier in 3s build + 17s test
+MISSED   crates/rbitcoin-ibd/src/ibd/header_walk.rs:2488:30: replace < with <= in unproved_anchor in 3s build + 17s test

@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 5988,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/events/mod.rs:1325:47: replace == with != in inject_learned_addrs",
+  "old_index": 6835,
+  "old_name": "crates/rbitcoin-ibd/src/ibd/header_walk.rs:2725:24: replace && with || in note_empty",
   "new_cap_used": false,
-  "run_id": "51910589606",
+  "run_id": "52069728696",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39810,
+  "old_remaining": 39851,
   "completed_new": 0,
-  "completed_old": 888
+  "completed_old": 847
 }
