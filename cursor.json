@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 9598,
-  "old_name": "crates/rbitcoin-mempool/src/fee_est.rs:82:5: replace bucket_count -> usize with 0",
+  "old_index": 11337,
+  "old_name": "crates/rbitcoin-net/src/chain.rs:1376:43: replace + with - in ChainHub::anti_dos_work_threshold",
   "new_cap_used": false,
   "run_id": "52247640315",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39158,
+  "old_remaining": 38959,
   "completed_new": 0,
-  "completed_old": 1540
+  "completed_old": 1739
 }
