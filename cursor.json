@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 8058,
-  "old_name": "crates/rbitcoin-ibd/src/ibd/rate.rs:133:17: replace == with != in PeerRate::eviction_bps",
+  "old_index": 9598,
+  "old_name": "crates/rbitcoin-mempool/src/fee_est.rs:82:5: replace bucket_count -> usize with 0",
   "new_cap_used": false,
-  "run_id": "52069728696",
+  "run_id": "52247640315",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39475,
+  "old_remaining": 39158,
   "completed_new": 0,
-  "completed_old": 1223
+  "completed_old": 1540
 }
