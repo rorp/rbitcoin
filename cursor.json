@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 11337,
-  "old_name": "crates/rbitcoin-net/src/chain.rs:1376:43: replace + with - in ChainHub::anti_dos_work_threshold",
+  "old_index": 11937,
+  "old_name": "crates/rbitcoin-net/src/chain.rs:5529:5: replace proposal_connect -> Result<(u64, Vec<Vec<TxOut>>), String> with Ok((0, vec![vec![]]))",
   "new_cap_used": false,
-  "run_id": "52247640315",
+  "run_id": "52474853216",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 38959,
+  "old_remaining": 40098,
   "completed_new": 0,
-  "completed_old": 1739
+  "completed_old": 600
 }
