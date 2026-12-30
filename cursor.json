@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 12939,
-  "old_name": "crates/rbitcoin-net/src/net_permissions.rs:93:34: replace == with != in Subnet::overlaps_loopback",
+  "old_index": 13703,
+  "old_name": "crates/rbitcoin-net/src/peer.rs:1771:17: replace && with || in application_handshake",
   "new_cap_used": false,
   "run_id": "52701837236",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40208,
+  "old_remaining": 39934,
   "completed_new": 0,
-  "completed_old": 490
+  "completed_old": 764
 }
