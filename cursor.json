@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 12449,
-  "old_name": "crates/rbitcoin-net/src/fee_history.rs:50:9: replace FeeHistory::get -> Option<HistoricalFeeBlock> with None",
+  "old_index": 12939,
+  "old_name": "crates/rbitcoin-net/src/net_permissions.rs:93:34: replace == with != in Subnet::overlaps_loopback",
   "new_cap_used": false,
-  "run_id": "52474853216",
+  "run_id": "52701837236",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 40186,
+  "old_remaining": 40208,
   "completed_new": 0,
-  "completed_old": 512
+  "completed_old": 490
 }
