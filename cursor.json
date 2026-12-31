@@ -1,14 +1,14 @@
 {
   "new_base": "ebc6e6787c9f790366d5d6e5a292ff718e6bbc8d",
   "new_skip": 0,
-  "old_index": 13703,
-  "old_name": "crates/rbitcoin-net/src/peer.rs:1771:17: replace && with || in application_handshake",
+  "old_index": 14402,
+  "old_name": "crates/rbitcoin-net/src/peer.rs:6985:9: delete match arm NetError::ConnectFailed{msg, ..} in accept_mutated_log_reason",
   "new_cap_used": false,
-  "run_id": "52701837236",
+  "run_id": "52923022383",
   "new_len": 0,
   "old_len": 40698,
   "new_remaining": 0,
-  "old_remaining": 39934,
+  "old_remaining": 39999,
   "completed_new": 0,
-  "completed_old": 764
+  "completed_old": 699
 }
